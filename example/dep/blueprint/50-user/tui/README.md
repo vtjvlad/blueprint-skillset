@@ -11,18 +11,18 @@ status: draft
 
 ## Содержание
 
-- [architecture-principle.md](architecture-principle.md) — единое API ядра, без дублирования логики
-- [capabilities.md](capabilities.md) — доступ ко всем возможностям CLI
-- [navigation.md](navigation.md) — дерево каталогов, граф зависимостей
-- [results-view.md](results-view.md) — таблицы, панели, сворачиваемые разделы
-- [operations.md](operations.md) — запуск анализа и модификаций
-- [configurator.md](configurator.md) — встроенный конфигуратор
-- [results-management.md](results-management.md) — работа с результатами
-- [output-presentation.md](output-presentation.md) — представление вывода
-- [results-saving.md](results-saving.md) — сохранение результатов
-- [interface-concept.md](interface-concept.md) — минималистичный отзывчивый UI
-- [api-usage.md](api-usage.md) — только публичное API
-- [future-interfaces.md](future-interfaces.md) — Web UI, REST API, IDE plugins
+- [architecture-principle.md](example/dep/blueprint/50-user/tui/architecture-principle.md) — единое API ядра, без дублирования логики
+- [capabilities.md](example/dep/blueprint/50-user/tui/capabilities.md) — доступ ко всем возможностям CLI
+- [navigation.md](example/dep/blueprint/50-user/tui/navigation.md) — дерево каталогов, граф зависимостей
+- [results-view.md](example/dep/blueprint/50-user/tui/results-view.md) — таблицы, панели, сворачиваемые разделы
+- [operations.md](example/dep/blueprint/50-user/tui/operations.md) — запуск анализа и модификаций
+- [configurator.md](example/dep/blueprint/50-user/tui/configurator.md) — встроенный конфигуратор
+- [results-management.md](example/dep/blueprint/50-user/tui/results-management.md) — работа с результатами
+- [output-presentation.md](example/dep/blueprint/50-user/tui/output-presentation.md) — представление вывода
+- [results-saving.md](example/dep/blueprint/50-user/tui/results-saving.md) — сохранение результатов
+- [interface-concept.md](example/dep/blueprint/50-user/tui/interface-concept.md) — минималистичный отзывчивый UI
+- [api-usage.md](example/dep/blueprint/50-user/tui/api-usage.md) — только публичное API
+- [future-interfaces.md](example/dep/blueprint/50-user/tui/future-interfaces.md) — Web UI, REST API, IDE plugins
 
 ## Связанные разделы
 

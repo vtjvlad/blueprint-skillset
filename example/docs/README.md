@@ -30,16 +30,16 @@ source: .dep/.blueprint/README.md
 
 ## Карта разделов
 
-- [00-project/](00-project/overview.md) — концепция, цели, правило, глоссарий
-- [10-technology/](10-technology/stack.md) — стек и внешние инструменты
-- [15-build-system/](15-build-system/README.md) — система сборки (`deferred`)
-- [20-architecture/](20-architecture/overview.md) — модули, контракты, модель
-- [20-features/](20-features/mvp-scope.md) — MVP-фичи и отложенный функционал
-- [35-configuration/](35-configuration/overview.md) — конфигурация ([MVP](35-configuration/overview.md) + [S05 `.conf`](35-configuration/s05-config.md) + [example](35-configuration/dependra.conf.example))
-- [40-development/](40-development/coding-principles.md) — принципы разработки
-- [50-cli/](50-cli/interface.md) — CLI (S01 + [s02](50-cli/s02-flags.md) + [s03](50-cli/s03-flags.md) + [s04](50-cli/s04-flags.md) + [s05](50-cli/s05-flags.md) + [s06](50-cli/s06-flags.md) + [s07](50-cli/s07-flags.md))
+- [00-project/](example/docs/00-project/overview.md) — концепция, цели, правило, глоссарий
+- [10-technology/](example/docs/10-technology/stack.md) — стек и внешние инструменты
+- [15-build-system/](example/docs/15-build-system/README.md) — система сборки (`deferred`)
+- [20-architecture/](example/docs/20-architecture/overview.md) — модули, контракты, модель
+- [20-features/](example/docs/20-features/mvp-scope.md) — MVP-фичи и отложенный функционал
+- [35-configuration/](example/docs/35-configuration/overview.md) — конфигурация ([MVP](example/docs/35-configuration/overview.md) + [S05 `.conf`](example/docs/35-configuration/s05-config.md) + [example](35-configuration/dependra.conf.example))
+- [40-development/](example/docs/40-development/coding-principles.md) — принципы разработки
+- [50-cli/](example/docs/50-cli/interface.md) — CLI (S01 + [s02](example/docs/50-cli/s02-flags.md) + [s03](example/docs/50-cli/s03-flags.md) + [s04](example/docs/50-cli/s04-flags.md) + [s05](example/docs/50-cli/s05-flags.md) + [s06](example/docs/50-cli/s06-flags.md) + [s07](example/docs/50-cli/s07-flags.md))
 
-Шаблон документа: [`_template.md`](_template.md).
+Шаблон документа: [`_template.md`](example/docs/_template.md).
 
 ## Процесс
 

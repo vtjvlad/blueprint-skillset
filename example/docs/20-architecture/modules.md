@@ -48,7 +48,7 @@ source: .dep/.blueprint/30-architecture/requirements/modules-and-responsibilitie
 
 ## Acceptance criteria
 
-- [ ] Список ролей согласован с [project-structure.md](project-structure.md)
+- [ ] Список ролей согласован с [project-structure.md](example/docs/20-architecture/project-structure.md)
 - [ ] Инспекторы не содержат CLI-парсинг
 - [ ] CLI не содержит парсинг AST
 - [ ] Нет пустых каталогов модулей «на будущее»

@@ -151,9 +151,9 @@ tags: [E, I, F]
 
 ## Зависимости
 
-- [README.md](README.md)
+- [README.md](example/docs/20-features/modifications/README.md)
 - [s07-flags.md](../../50-cli/s07-flags.md)
-- Ops: [code-ops.md](code-ops.md), [imports-exports-ops.md](imports-exports-ops.md), [environment-ops.md](environment-ops.md), [comments-ops.md](comments-ops.md), [ai-mods.md](ai-mods.md)
+- Ops: [code-ops.md](example/docs/20-features/modifications/code-ops.md), [imports-exports-ops.md](example/docs/20-features/modifications/imports-exports-ops.md), [environment-ops.md](example/docs/20-features/modifications/environment-ops.md), [comments-ops.md](example/docs/20-features/modifications/comments-ops.md), [ai-mods.md](example/docs/20-features/modifications/ai-mods.md)
 
 ## Acceptance criteria
 

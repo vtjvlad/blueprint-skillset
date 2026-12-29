@@ -26,7 +26,7 @@ tags: [D]
 ### Не входит
 
 - Автофикс / удаление импортов (S07)
-- Quality metrics / smells — спека S06: [code-quality-analysis.md](code-quality-analysis.md)
+- Quality metrics / smells — спека S06: [code-quality-analysis.md](example/docs/20-features/analysis/code-quality-analysis.md)
 - Visualization графа циклов (S05)
 - TypeScript / JSX как обязательный язык (S09)
 - Полный monorepo / package-exports resolve beyond Node-like S01
@@ -143,7 +143,7 @@ External / bare (`isExternal: true`) **не** дают `BROKEN_IMPORT` / `PATH_R
 
 ## Корень проекта и граф (cycles / unused exports)
 
-Те же правила, что [dependency-analysis.md](dependency-analysis.md):
+Те же правила, что [dependency-analysis.md](example/docs/20-features/analysis/dependency-analysis.md):
 
 1. Ближайший `package.json` вверх от директории целевого файла.
 2. Иначе `cwd` из контекста.
@@ -187,8 +187,8 @@ Findings в `data.diagnostics` — **не** ошибки инспектора (`
 
 ## Зависимости
 
-- [import-export-analysis.md](import-export-analysis.md) (prerequisite)
-- [dependency-analysis.md](dependency-analysis.md) (корень / scan / pathMode)
+- [import-export-analysis.md](example/docs/20-features/analysis/import-export-analysis.md) (prerequisite)
+- [dependency-analysis.md](example/docs/20-features/analysis/dependency-analysis.md) (корень / scan / pathMode)
 - [project-model.md](../../20-architecture/project-model.md)
 - [inspector-contract.md](../../20-architecture/inspector-contract.md)
 - [s03-flags.md](../../50-cli/s03-flags.md)

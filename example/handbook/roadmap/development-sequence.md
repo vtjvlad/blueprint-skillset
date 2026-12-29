@@ -7,23 +7,23 @@ source: .dep/.blueprint/80-roadmap/development-sequence.md, 00-project/main-rule
 
 # Последовательность разработки
 
-Полная цепочка больших этапов `S01`–`S11`. Детали — в [stages/](stages/), задачи S01 — в [mvp-backlog.md](mvp-backlog.md).
+Полная цепочка больших этапов `S01`–`S11`. Детали — в [stages/](stages/), задачи S01 — в [mvp-backlog.md](example/handbook/roadmap/mvp-backlog.md).
 
 ## Обзор
 
 | Этап | Суть | dependsOn |
 |------|------|-----------|
-| [S01](stages/01-mvp-core.md) | MVP core: спека → каркас → инспекторы B/M → стабилизация | — |
-| [S02](stages/02-deepen-analysis.md) | Углубление анализа B/M | S01 |
-| [S03](stages/03-validation.md) | Validation (D) | S02 |
-| [S04](stages/04-environment-runtime.md) | Environment / runtime (P+U) | S02 |
-| [S05](stages/05-visualization-config.md) | Visualization + config (E) | S03 |
-| [S06](stages/06-quality-ai.md) | Quality + AI explain (F+I) | S03 |
-| [S07](stages/07-modifications.md) | Modifications / enhancement | S05, S06 |
-| [S08](stages/08-tui-surfaces.md) | TUI и поверхности | S07 |
-| [S09](stages/09-multilang.md) | Multi-language + LSP/Tree-sitter | S08 |
-| [S10](stages/10-platform-monorepo.md) | Platform / monorepo | S09 |
-| [S11](stages/11-build-system.md) | Build System | S10 |
+| [S01](example/handbook/roadmap/stages/01-mvp-core.md) | MVP core: спека → каркас → инспекторы B/M → стабилизация | — |
+| [S02](example/handbook/roadmap/stages/02-deepen-analysis.md) | Углубление анализа B/M | S01 |
+| [S03](example/handbook/roadmap/stages/03-validation.md) | Validation (D) | S02 |
+| [S04](example/handbook/roadmap/stages/04-environment-runtime.md) | Environment / runtime (P+U) | S02 |
+| [S05](example/handbook/roadmap/stages/05-visualization-config.md) | Visualization + config (E) | S03 |
+| [S06](example/handbook/roadmap/stages/06-quality-ai.md) | Quality + AI explain (F+I) | S03 |
+| [S07](example/handbook/roadmap/stages/07-modifications.md) | Modifications / enhancement | S05, S06 |
+| [S08](example/handbook/roadmap/stages/08-tui-surfaces.md) | TUI и поверхности | S07 |
+| [S09](example/handbook/roadmap/stages/09-multilang.md) | Multi-language + LSP/Tree-sitter | S08 |
+| [S10](example/handbook/roadmap/stages/10-platform-monorepo.md) | Platform / monorepo | S09 |
+| [S11](example/handbook/roadmap/stages/11-build-system.md) | Build System | S10 |
 
 Параллели: S04 ∥ S03 (после S02); S05 ∥ S06 (после S03). S11 — строго после остальных.
 
@@ -60,7 +60,7 @@ source: .dep/.blueprint/80-roadmap/development-sequence.md, 00-project/main-rule
 2. Обновление `handbook/context` — **MVP-011 сделано**
 3. Переход к S02 (версия пакета `0.0.47`; дальше **не повышать** без решения владельца)
 
-Задачи: [mvp-backlog.md](mvp-backlog.md) (`MVP-001`…`011` — все `завершено`).
+Задачи: [mvp-backlog.md](example/handbook/roadmap/mvp-backlog.md) (`MVP-001`…`011` — все `завершено`).
 
 ---
 

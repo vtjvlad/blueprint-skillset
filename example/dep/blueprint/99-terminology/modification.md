@@ -12,6 +12,6 @@ status: draft
 
 ## Связанные разделы
 
-- [transformation.md](transformation.md)
-- [refactoring.md](refactoring.md)
+- [transformation.md](example/dep/blueprint/99-terminology/transformation.md)
+- [refactoring.md](example/dep/blueprint/99-terminology/refactoring.md)
 - [../20-features/modifications/README.md](../20-features/modifications/README.md)

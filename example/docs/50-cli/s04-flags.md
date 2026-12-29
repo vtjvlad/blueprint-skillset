@@ -15,7 +15,7 @@ source: handbook/roadmap/stages/04-environment-runtime.md, docs/50-cli/interface
 
 ## Правила short
 
-См. [interface.md — Короткие флаги](interface.md#короткие-флаги).  
+См. [interface.md — Короткие флаги](example/docs/50-cli/interface.md#короткие-флаги).  
 Short S01–S03 не переназначать (`-b|-i|-e|-g|-j|-p|-h|-v|-a|-en|-va`).
 
 ## Флаги операций S04
@@ -113,7 +113,7 @@ Short S01–S03 не переназначать (`-b|-i|-e|-g|-j|-p|-h|-v|-a|-en
 └────────────────────────────────────────────────┘
 ```
 
-См. [output-formats.md](output-formats.md#секции-s04).
+См. [output-formats.md](example/docs/50-cli/output-formats.md#секции-s04).
 
 ## Acceptance criteria
 

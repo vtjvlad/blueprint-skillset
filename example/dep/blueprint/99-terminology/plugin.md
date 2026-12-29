@@ -14,6 +14,6 @@ status: draft
 
 ## Связанные разделы
 
-- [analyzer.md](analyzer.md)
-- [inspector.md](inspector.md)
+- [analyzer.md](example/dep/blueprint/99-terminology/analyzer.md)
+- [inspector.md](example/dep/blueprint/99-terminology/inspector.md)
 - [../30-architecture/principles/extensibility.md](../30-architecture/principles/extensibility.md)

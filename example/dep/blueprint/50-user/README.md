@@ -11,16 +11,16 @@ CLI — основной интерфейс автоматизации. TUI — 
 
 ## Содержание раздела
 
-- [cli-flags.md](cli-flags.md) — флаги CLI (--basic, --imports, --graph и др.)
-- [config-tui-integration.md](config-tui-integration.md) — единая конфигурация CLI/TUI
-- [tui/](tui/README.md) — TUI-приложение
-  - [architecture-principle.md](tui/architecture-principle.md) — использование ядра
-  - [navigation.md](tui/navigation.md) — навигация
-  - [results-view.md](tui/results-view.md) — просмотр результатов
-  - [operations.md](tui/operations.md) — выполнение операций
-  - [configurator.md](tui/configurator.md) — конфигуратор
-  - [interface-concept.md](tui/interface-concept.md) — концепция интерфейса
-  - [future-interfaces.md](tui/future-interfaces.md) — Web UI, REST API, IDE
+- [cli-flags.md](example/dep/blueprint/50-user/cli-flags.md) — флаги CLI (--basic, --imports, --graph и др.)
+- [config-tui-integration.md](example/dep/blueprint/50-user/config-tui-integration.md) — единая конфигурация CLI/TUI
+- [tui/](example/dep/blueprint/50-user/tui/README.md) — TUI-приложение
+  - [architecture-principle.md](example/dep/blueprint/50-user/tui/architecture-principle.md) — использование ядра
+  - [navigation.md](example/dep/blueprint/50-user/tui/navigation.md) — навигация
+  - [results-view.md](example/dep/blueprint/50-user/tui/results-view.md) — просмотр результатов
+  - [operations.md](example/dep/blueprint/50-user/tui/operations.md) — выполнение операций
+  - [configurator.md](example/dep/blueprint/50-user/tui/configurator.md) — конфигуратор
+  - [interface-concept.md](example/dep/blueprint/50-user/tui/interface-concept.md) — концепция интерфейса
+  - [future-interfaces.md](example/dep/blueprint/50-user/tui/future-interfaces.md) — Web UI, REST API, IDE
 
 ## Связанные разделы
 

@@ -10,7 +10,7 @@ tags: [E, I]
 
 ## Цель
 
-Детерминированные правки комментариев в целевом JS-файле (без обязательного AI). AI-улучшение комментариев — опционально через [ai-mods.md](ai-mods.md).
+Детерминированные правки комментариев в целевом JS-файле (без обязательного AI). AI-улучшение комментариев — опционально через [ai-mods.md](example/docs/20-features/modifications/ai-mods.md).
 
 ## Границы
 
@@ -46,7 +46,7 @@ Min S07: **`--strip-comments`** как полный AC; `--comment-banner` — n
 
 ## Зависимости
 
-- [safety.md](safety.md)
+- [safety.md](example/docs/20-features/modifications/safety.md)
 - [s07-flags.md](../../50-cli/s07-flags.md)
 
 ## Acceptance criteria

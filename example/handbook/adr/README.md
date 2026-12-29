@@ -11,7 +11,7 @@ source: .dep/.blueprint/70-adr
 
 ## Документы
 
-- [template.md](template.md) — структура записи
+- [template.md](example/handbook/adr/template.md) — структура записи
 - Правила ниже — когда создавать / не создавать
 
 ## Когда создавать ADR
@@ -38,7 +38,7 @@ source: .dep/.blueprint/70-adr
 
 | ID | Заголовок | Статус | Дата |
 |----|-----------|--------|------|
-| [ADR-0001](ADR-0001-js-ast-parser.md) | Выбор JS AST-парсера для MVP (Acorn) | Принято | 2026-09-08 |
+| [ADR-0001](example/handbook/adr/ADR-0001-js-ast-parser.md) | Выбор JS AST-парсера для MVP (Acorn) | Принято | 2026-09-08 |
 
 ## Связь с blueprint
 

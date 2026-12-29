@@ -24,12 +24,12 @@ tags: [E, I, F]
 
 | Документ | Назначение |
 |----------|------------|
-| [safety.md](safety.md) | Preview, dry-run, backup, undo, selective apply, change report |
-| [code-ops.md](code-ops.md) | Format / normalize / sort imports / blank lines |
-| [imports-exports-ops.md](imports-exports-ops.md) | Fix / remove / add imports·exports по сигналам анализа |
-| [environment-ops.md](environment-ops.md) | Установка npm-зависимостей (явный opt-in) |
-| [comments-ops.md](comments-ops.md) | Добавление / удаление / унификация комментариев |
-| [ai-mods.md](ai-mods.md) | Опциональные AI-правки (не обязательны для ядра) |
+| [safety.md](example/docs/20-features/modifications/safety.md) | Preview, dry-run, backup, undo, selective apply, change report |
+| [code-ops.md](example/docs/20-features/modifications/code-ops.md) | Format / normalize / sort imports / blank lines |
+| [imports-exports-ops.md](example/docs/20-features/modifications/imports-exports-ops.md) | Fix / remove / add imports·exports по сигналам анализа |
+| [environment-ops.md](example/docs/20-features/modifications/environment-ops.md) | Установка npm-зависимостей (явный opt-in) |
+| [comments-ops.md](example/docs/20-features/modifications/comments-ops.md) | Добавление / удаление / унификация комментариев |
+| [ai-mods.md](example/docs/20-features/modifications/ai-mods.md) | Опциональные AI-правки (не обязательны для ядра) |
 | [../../50-cli/s07-flags.md](../../50-cli/s07-flags.md) | CLI long/short, pipeline, help |
 
 ## Границы S07

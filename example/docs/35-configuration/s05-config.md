@@ -11,7 +11,7 @@ source: .dep/.blueprint/35-configurations
 
 Расширить MVP-конфиг (defaults + CLI) до **иерархии файлов**, **профилей**, сахарного **`--level`**, поведения/оформления вывода, алиасов флагов и слота **AI provider** — без зашивания уровней/профилей в инспекторы.
 
-MVP-база: [overview.md](overview.md). Наглядный шаблон: [`dependra.conf.example`](dependra.conf.example).
+MVP-база: [overview.md](example/docs/35-configuration/overview.md). Наглядный шаблон: [`dependra.conf.example`](dependra.conf.example).
 
 ## Границы
 
@@ -218,7 +218,7 @@ explain = false
 
 ## Зависимости
 
-- [overview.md](overview.md)
+- [overview.md](example/docs/35-configuration/overview.md)
 - [dependra.conf.example](dependra.conf.example)
 - [analysis-levels.md](../40-development/analysis-levels.md)
 - [s05-flags.md](../50-cli/s05-flags.md)

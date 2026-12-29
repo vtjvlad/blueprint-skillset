@@ -25,11 +25,11 @@ tags: [F]
 - Findings (smells), единый список `findings` + `summary` по severity
 - Подозрительные конструкции (эвристики, см. коды)
 - JSON-ключ инспектора `code-quality-analysis`; text-секция `quality`
-- Работа **offline**; AI explain — отдельная спека ([ai-explain.md](ai-explain.md))
+- Работа **offline**; AI explain — отдельная спека ([ai-explain.md](example/docs/20-features/analysis/ai-explain.md))
 
 ### Не входит
 
-- Подробные текстовые объяснения / рекомендации LLM (→ [ai-explain.md](ai-explain.md))
+- Подробные текстовые объяснения / рекомендации LLM (→ [ai-explain.md](example/docs/20-features/analysis/ai-explain.md))
 - Автофикс / правки файла (S07)
 - Дублирование diagnostics S03 (`CYCLE`, `UNUSED_IMPORT` / `UNUSED_EXPORT`, `BROKEN_IMPORT`, …) — quality **не** повторяет validation
 - Межфайловое дублирование по всему monorepo (только **внутри целевого** файла)
@@ -47,7 +47,7 @@ tags: [F]
 Спека флагов: [s06-flags.md](../../50-cli/s06-flags.md).  
 Short-алгоритм: [interface.md](../../50-cli/interface.md#короткие-флаги).
 
-`--explain` / конфиг `ai.explain` **OR-включают** `quality` (см. [ai-explain.md](ai-explain.md), [s06-flags.md](../../50-cli/s06-flags.md)).
+`--explain` / конфиг `ai.explain` **OR-включают** `quality` (см. [ai-explain.md](example/docs/20-features/analysis/ai-explain.md), [s06-flags.md](../../50-cli/s06-flags.md)).
 
 ## Инспектор
 
@@ -201,8 +201,8 @@ Findings **не** являются ошибкой инспектора (`status:
 ## Зависимости
 
 - [inspector-contract.md](../../20-architecture/inspector-contract.md)
-- [validation.md](validation.md) — граница с diagnostics D
-- [ai-explain.md](ai-explain.md) — опциональные объяснения поверх findings
+- [validation.md](example/docs/20-features/analysis/validation.md) — граница с diagnostics D
+- [ai-explain.md](example/docs/20-features/analysis/ai-explain.md) — опциональные объяснения поверх findings
 - [s06-flags.md](../../50-cli/s06-flags.md)
 - [analysis-levels.md](../../40-development/analysis-levels.md)
 

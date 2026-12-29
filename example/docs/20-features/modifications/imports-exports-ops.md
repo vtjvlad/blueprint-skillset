@@ -26,7 +26,7 @@ Min S07: реализовать **`--fix-imports` / `-fi`** полностью; 
 ### Не входит
 
 - Перенос импортов/экспортов между произвольными файлами (blueprint «перенос» → later)
-- Автодобавление npm-пакетов в код + install одним флагом (install — [environment-ops.md](environment-ops.md); add import — только если есть явный локальный символ)
+- Автодобавление npm-пакетов в код + install одним флагом (install — [environment-ops.md](example/docs/20-features/modifications/environment-ops.md); add import — только если есть явный локальный символ)
 - TypeScript path mapping
 - «Умный» barrel-оптимизатор всего monorepo
 
@@ -74,7 +74,7 @@ Min S07: реализовать **`--fix-imports` / `-fi`** полностью; 
 
 - [validation.md](../analysis/validation.md)
 - [import-export-analysis.md](../analysis/import-export-analysis.md)
-- [safety.md](safety.md)
+- [safety.md](example/docs/20-features/modifications/safety.md)
 - [s07-flags.md](../../50-cli/s07-flags.md)
 
 ## Acceptance criteria

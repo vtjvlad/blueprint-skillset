@@ -24,8 +24,8 @@ source: .dep/.blueprint/40-development-guidelines/coding-principles.md
 
 ## Связанные документы
 
-- [minimal-implementation.md](minimal-implementation.md)
-- [analysis-levels.md](analysis-levels.md)
+- [minimal-implementation.md](example/docs/40-development/minimal-implementation.md)
+- [analysis-levels.md](example/docs/40-development/analysis-levels.md)
 - [stack.md](../10-technology/stack.md)
 
 ## Acceptance criteria

@@ -25,11 +25,11 @@ Dependra строится как **модульная** система: масш
 
 ## Документы раздела
 
-- [modules.md](modules.md) — роли модулей
-- [inspector-contract.md](inspector-contract.md) — контракт инспектора
-- [project-model.md](project-model.md) — единая модель (MVP)
-- [project-structure.md](project-structure.md) — дерево `src/`
-- [limitations.md](limitations.md) — запреты
+- [modules.md](example/docs/20-architecture/modules.md) — роли модулей
+- [inspector-contract.md](example/docs/20-architecture/inspector-contract.md) — контракт инспектора
+- [project-model.md](example/docs/20-architecture/project-model.md) — единая модель (MVP)
+- [project-structure.md](example/docs/20-architecture/project-structure.md) — дерево `src/`
+- [limitations.md](example/docs/20-architecture/limitations.md) — запреты
 
 ## Pipeline (кратко)
 

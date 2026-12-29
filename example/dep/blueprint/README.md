@@ -9,9 +9,9 @@ status: draft
 Модульная спецификация проекта Dependra — CLI-платформы для исследования файлов, проектов и исходного кода.
 
 > **Роль AI:** опытный архитектор ПО, Senior Node.js разработчик и инженер по статическому анализу кода.  
-> Подробнее: [00-project/role.md](00-project/role.md)
+> Подробнее: [00-project/role.md](example/dep/blueprint/00-project/role.md)
 
-Исходный монолитный документ: [prompt.md](prompt.md) (архив, не редактировать).
+Исходный монолитный документ: [prompt.md](example/dep/blueprint/prompt.md) (архив, не редактировать).
 
 ## Нумерация разделов
 
@@ -73,24 +73,24 @@ status: draft
 ## Быстрая навигация
 
 ### Основа проекта
-- [00-project/](00-project/README.md) — что такое Dependra и главное правило
-- [00-project/main-rule.md](00-project/main-rule.md) — сначала архитектура, не весь функционал сразу
+- [00-project/](example/dep/blueprint/00-project/README.md) — что такое Dependra и главное правило
+- [00-project/main-rule.md](example/dep/blueprint/00-project/main-rule.md) — сначала архитектура, не весь функционал сразу
 
 ### Разработка
-- [30-architecture/](30-architecture/README.md) — модульность, контракты, структура src/
-- [40-development-guidelines/](40-development-guidelines/README.md) — SOLID, минимальная реализация
-- [15-build-system/](15-build-system/README.md) — монорепозиторий, CI/CD
-- [80-roadmap/](80-roadmap/README.md) — процесс разработки
+- [30-architecture/](example/dep/blueprint/30-architecture/README.md) — модульность, контракты, структура src/
+- [40-development-guidelines/](example/dep/blueprint/40-development-guidelines/README.md) — SOLID, минимальная реализация
+- [15-build-system/](example/dep/blueprint/15-build-system/README.md) — монорепозиторий, CI/CD
+- [80-roadmap/](example/dep/blueprint/80-roadmap/README.md) — процесс разработки
 
 ### Функционал
-- [20-features/](20-features/README.md) — все операции анализа и модификации
-- [20-features/priority-tags.md](20-features/priority-tags.md) — теги -B/-M/-U/-P/-D/-F/-I
-- [50-user/cli-flags.md](50-user/cli-flags.md) — флаги CLI
+- [20-features/](example/dep/blueprint/20-features/README.md) — все операции анализа и модификации
+- [20-features/priority-tags.md](example/dep/blueprint/20-features/priority-tags.md) — теги -B/-M/-U/-P/-D/-F/-I
+- [50-user/cli-flags.md](example/dep/blueprint/50-user/cli-flags.md) — флаги CLI
 
 ### Справочники
-- [00-project/30-glossary/](00-project/30-glossary/README.md) — краткий указатель
-- [99-terminology/](99-terminology/README.md) — полные определения терминов
-- [90-context/](90-context/README.md) — индекс знаний для продолжения разработки
+- [00-project/30-glossary/](example/dep/blueprint/00-project/30-glossary/README.md) — краткий указатель
+- [99-terminology/](example/dep/blueprint/99-terminology/README.md) — полные определения терминов
+- [90-context/](example/dep/blueprint/90-context/README.md) — индекс знаний для продолжения разработки
 
 ## Формат файлов
 
@@ -108,4 +108,4 @@ status: draft
 
 ## Связанные документы
 
-- [prompt.md](prompt.md) — исходная спецификация (2721 строк)
+- [prompt.md](example/dep/blueprint/prompt.md) — исходная спецификация (2721 строк)

@@ -102,7 +102,7 @@ tags: [U]
 
 ## Зависимости
 
-- [environment-validation.md](environment-validation.md) (пересекается по node/version; разные секции отчёта)
+- [environment-validation.md](example/docs/20-features/analysis/environment-validation.md) (пересекается по node/version; разные секции отчёта)
 - [s04-flags.md](../../50-cli/s04-flags.md)
 - basic language hints — optional, не жёсткий prerequisite
 

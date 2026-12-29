@@ -32,4 +32,4 @@ source: .dep/.blueprint/80-roadmap/task-structure.md
 - **результат:** как проверить (AC)
 ```
 
-Для задач S01 допускается краткая табличная форма в [mvp-backlog.md](mvp-backlog.md) без полного блока выше.
+Для задач S01 допускается краткая табличная форма в [mvp-backlog.md](example/handbook/roadmap/mvp-backlog.md) без полного блока выше.

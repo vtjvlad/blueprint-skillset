@@ -15,7 +15,7 @@ source: handbook/roadmap/stages/05-visualization-config.md, docs/50-cli/interfac
 
 ## Правила short
 
-См. [interface.md — Короткие флаги](interface.md#короткие-флаги).  
+См. [interface.md — Короткие флаги](example/docs/50-cli/interface.md#короткие-флаги).  
 Short S01–S04 не переназначать  
 (`-b|-i|-e|-g|-j|-p|-h|-v|-a|-en|-va|-env|-c|-ec|-r|-io`).
 
@@ -117,7 +117,7 @@ Short S01–S04 не переназначать
 
 ## Text (идея секций)
 
-См. [visualization.md](../20-features/analysis/visualization.md), [metadata.md](../20-features/analysis/metadata.md), [output-formats.md](output-formats.md#секции-s05).
+См. [visualization.md](../20-features/analysis/visualization.md), [metadata.md](../20-features/analysis/metadata.md), [output-formats.md](example/docs/50-cli/output-formats.md#секции-s05).
 
 ## Acceptance criteria
 

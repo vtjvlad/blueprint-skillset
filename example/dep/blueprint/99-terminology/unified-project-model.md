@@ -16,8 +16,8 @@ status: draft
 
 ## Связанные разделы
 
-- [semantic-model.md](semantic-model.md)
-- [ast.md](ast.md)
-- [lsp.md](lsp.md)
-- [dependency-graph.md](dependency-graph.md)
-- [symbol-index.md](symbol-index.md)
+- [semantic-model.md](example/dep/blueprint/99-terminology/semantic-model.md)
+- [ast.md](example/dep/blueprint/99-terminology/ast.md)
+- [lsp.md](example/dep/blueprint/99-terminology/lsp.md)
+- [dependency-graph.md](example/dep/blueprint/99-terminology/dependency-graph.md)
+- [symbol-index.md](example/dep/blueprint/99-terminology/symbol-index.md)

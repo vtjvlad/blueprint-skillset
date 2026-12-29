@@ -109,7 +109,7 @@ tags: [U]
 
 ## Зависимости
 
-- [import-export-analysis.md](import-export-analysis.md) / parsers (AST)
+- [import-export-analysis.md](example/docs/20-features/analysis/import-export-analysis.md) / parsers (AST)
 - [s04-flags.md](../../50-cli/s04-flags.md)
 - [inspector-contract.md](../../20-architecture/inspector-contract.md)
 

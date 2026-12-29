@@ -15,9 +15,9 @@ source: .dep/.blueprint/20-features/README.md, 00-project/main-rule.md
 
 | ID | Фича | Тег | Документ |
 |----|------|-----|----------|
-| F-B1 | Базовая информация о файле | B | [basic-file-information.md](analysis/basic-file-information.md) |
-| F-M1 | Анализ импортов и экспортов | M | [import-export-analysis.md](analysis/import-export-analysis.md) |
-| F-M2 | Отображение зависимостей | M | [dependency-analysis.md](analysis/dependency-analysis.md) |
+| F-B1 | Базовая информация о файле | B | [basic-file-information.md](example/docs/20-features/analysis/basic-file-information.md) |
+| F-M1 | Анализ импортов и экспортов | M | [import-export-analysis.md](example/docs/20-features/analysis/import-export-analysis.md) |
+| F-M2 | Отображение зависимостей | M | [dependency-analysis.md](example/docs/20-features/analysis/dependency-analysis.md) |
 | F-CLI | Минимальный CLI + JSON | — | [../50-cli/interface.md](../50-cli/interface.md) |
 | F-CORE | Каркас core + контракт инспектора | — | [../20-architecture/inspector-contract.md](../20-architecture/inspector-contract.md) |
 
@@ -27,7 +27,7 @@ source: .dep/.blueprint/20-features/README.md, 00-project/main-rule.md
 
 ## Не входит
 
-См. [deferred/README.md](deferred/README.md):
+См. [deferred/README.md](example/docs/20-features/deferred/README.md):
 
 - Доп. file info сверх MVP-полей, metadata U, runtime U, permissions-heavy P
 - Validation D, quality F, visualization E, AI I
@@ -40,7 +40,7 @@ source: .dep/.blueprint/20-features/README.md, 00-project/main-rule.md
 
 Операции независимы и комбинируемы: по отдельности, вместе, наборами (профили — позже).
 
-См. [operations-principles.md](operations-principles.md), [priority-tags.md](priority-tags.md).
+См. [operations-principles.md](example/docs/20-features/operations-principles.md), [priority-tags.md](example/docs/20-features/priority-tags.md).
 
 ## Acceptance criteria
 

@@ -18,6 +18,6 @@ status: draft
 
 ## Связанные разделы
 
-- [analyzer.md](analyzer.md)
-- [unified-project-model.md](unified-project-model.md)
-- [diagnostics.md](diagnostics.md)
+- [analyzer.md](example/dep/blueprint/99-terminology/analyzer.md)
+- [unified-project-model.md](example/dep/blueprint/99-terminology/unified-project-model.md)
+- [diagnostics.md](example/dep/blueprint/99-terminology/diagnostics.md)

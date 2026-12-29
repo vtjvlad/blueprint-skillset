@@ -20,11 +20,15 @@ description: >-
 | Документировать существующий проект, в т.ч. без Blueprint | Repository: инвентаризируй код, конфиги/миграции, API, UI, tests, build и имеющиеся docs/handbook; описывай AS-IS с доказательствами, предложения отделяй |
 | Обновить документацию после изменений / сверить реализацию | Reconcile: найди затронутые контракты и задачи, сравни diff/code/tests, обнови только релевантные docs/handbook, зарегистрируй drift |
 
-Прочитай [структуру и форматы](references/structure.md). Для Promote и Reconcile читай [workflow и sources](references/workflow.md); для Repository/Reconcile — [инвентаризацию](references/repository.md). Для планов и статусов читай [roadmap](references/roadmap.md), для финального контроля — [quality gate](references/quality.md). Если проект содержит skills/example/, изучи существующие README, несколько детальных фич, архитектурные schema/contracts, ADR и stage/TODO, не копируй контент другого проекта.
+Прочитай [структуру и форматы](references/structure.md). Для Promote и Reconcile читай [workflow и sources](references/workflow.md); для Repository/Reconcile — [инвентаризацию](references/repository.md). Для планов и статусов читай [roadmap](references/roadmap.md), для финального контроля — [quality gate](references/quality.md). Для нового комплекта построй дерево по встроенному справочнику структуры, а этапы и задачи оформи по встроенным шаблонам roadmap. Выбирай страницы по охвату и фактическим или согласованным интерфейсам проекта.
+
+В этом репозитории справочный комплект включает [Blueprint](../blueprint/example/.dep/.blueprint/README.md),
+[docs/](../blueprint/example/docs/README.md) и [handbook/](../blueprint/example/handbook/README.md).
+Для построения выходного дерева достаточно встроенных справочников скилла.
 
 ## Выход и границы
 
-- По умолчанию корень репозитория: docs/ — рабочая продуктовая спека (включая пользовательские/публичные интерфейсы и AS-IS reference при необходимости); handbook/ — ADR, roadmap/stages/TODO, context/evidence. Название handbook берётся из фактического примера; если владелец явно задаёт другое, используй его.
+- По умолчанию корень репозитория: docs/ — рабочая продуктовая спека (включая пользовательские/публичные интерфейсы и AS-IS reference при необходимости); handbook/ — ADR, roadmap/stages/TODO, context/evidence. Если владелец явно задаёт другое название handbook, используй его.
 - .dep/.blueprint/ или .blueprint/ — архив исходных требований, read-only для данного навыка. Не изменять исходный архив, skill, runtime config, код, тесты или release version без отдельной задачи. Не перезаписывать accepted документы или существующий handbook при неясном конфликте.
 - Если существующие docs/handbook имеют договорённую структуру/ID, продолжи их; если новый проект — используй модульное дерево из structure.md. Старые спецификации вне выбранного дерева оставь на месте, укажи какой документ теперь является рабочим. Не делать две синхронизируемые копии канонической спецификации.
 - Согласованные требования owner/ADR/accepted docs — нормативные. Код/test/runtime — факты реализации, не автоматическая отмена контракта. При расхождении отдели AS-IS / TO-BE, drift / impact / plan; если значение accepted behavior конфликтует, спроси владельца при блокирующем противоречии или отметь review.

@@ -14,7 +14,7 @@ status: draft
 
 ## Связанные разделы
 
-- [unified-project-model.md](unified-project-model.md)
-- [ast.md](ast.md)
-- [lsp.md](lsp.md)
-- [symbol-index.md](symbol-index.md)
+- [unified-project-model.md](example/dep/blueprint/99-terminology/unified-project-model.md)
+- [ast.md](example/dep/blueprint/99-terminology/ast.md)
+- [lsp.md](example/dep/blueprint/99-terminology/lsp.md)
+- [symbol-index.md](example/dep/blueprint/99-terminology/symbol-index.md)

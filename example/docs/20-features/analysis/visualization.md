@@ -32,7 +32,7 @@ tags: [E]
 - Интерактивный canvas / TUI-граф (S08)
 - Автооткрытие Graphviz/Mermaid-рендерера во внешнем GUI
 - Полный monorepo / package-exports resolve beyond Node-like S01–S03
-- Quality / architectural smells — спека S06: [code-quality-analysis.md](code-quality-analysis.md) (не поверх viz в S05)
+- Quality / architectural smells — спека S06: [code-quality-analysis.md](example/docs/20-features/analysis/code-quality-analysis.md) (не поверх viz в S05)
 - Замена секции `graph` (S01): viz — **отдельная** операция
 
 ## CLI
@@ -53,7 +53,7 @@ Short-алгоритм: [interface.md](../../50-cli/interface.md#коротки�
 - Ключ в `results`: `visualization` — если запрошен хотя бы один viz-флаг.
 - Prerequisites (pipeline, ключи в `results` не обязательны):
   - import-export целевого;
-  - для dependency-graph / export-consumers — scan/граф как у [dependency-analysis](dependency-analysis.md) / [validation](validation.md).
+  - для dependency-graph / export-consumers — scan/граф как у [dependency-analysis](example/docs/20-features/analysis/dependency-analysis.md) / [validation](example/docs/20-features/analysis/validation.md).
 
 ## Вход
 
@@ -152,7 +152,7 @@ Short-алгоритм: [interface.md](../../50-cli/interface.md#коротки�
 
 ## Правила
 
-1. Корень проекта / scan / resolve — как [dependency-analysis.md](dependency-analysis.md).
+1. Корень проекта / scan / resolve — как [dependency-analysis.md](example/docs/20-features/analysis/dependency-analysis.md).
 2. **dependency-graph:** локальные рёбра + external-соседи целевого (external — листья без исходящих).
 3. **import-tree:** BFS/DFS от target по imports, max depth **3** (константа S05; глубже — truncation в узле `…`).
 4. **export-consumers:** файлы из `importedBy` (reverse-scan); без полного symbol-level matching (это S02 entities) — ребро file→target достаточно.
@@ -176,8 +176,8 @@ Short-алгоритм: [interface.md](../../50-cli/interface.md#коротки�
 
 ## Зависимости
 
-- [dependency-analysis.md](dependency-analysis.md)
-- [import-export-analysis.md](import-export-analysis.md)
+- [dependency-analysis.md](example/docs/20-features/analysis/dependency-analysis.md)
+- [import-export-analysis.md](example/docs/20-features/analysis/import-export-analysis.md)
 - [inspector-contract.md](../../20-architecture/inspector-contract.md)
 - [s05-flags.md](../../50-cli/s05-flags.md)
 

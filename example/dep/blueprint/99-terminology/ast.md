@@ -24,6 +24,6 @@ AST тесно связан с Символами, поскольку именн
 
 ## Связанные разделы
 
-- [semantic-model.md](semantic-model.md)
-- [parser.md](parser.md)
-- [symbol.md](symbol.md)
+- [semantic-model.md](example/dep/blueprint/99-terminology/semantic-model.md)
+- [parser.md](example/dep/blueprint/99-terminology/parser.md)
+- [symbol.md](example/dep/blueprint/99-terminology/symbol.md)

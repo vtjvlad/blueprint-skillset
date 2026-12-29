@@ -11,10 +11,10 @@ status: draft
 
 ## Содержание раздела
 
-- [coding-principles.md](coding-principles.md) — SOLID, DRY, KISS, ES Modules, JSDoc
-- [minimal-implementation.md](minimal-implementation.md) — минимально необходимая реализация
-- [analysis-levels.md](analysis-levels.md) — уровневая система анализа (--level 1..5)
-- [performance.md](performance.md) — производительность (кэш, workers, одно чтение)
+- [coding-principles.md](example/dep/blueprint/40-development-guidelines/coding-principles.md) — SOLID, DRY, KISS, ES Modules, JSDoc
+- [minimal-implementation.md](example/dep/blueprint/40-development-guidelines/minimal-implementation.md) — минимально необходимая реализация
+- [analysis-levels.md](example/dep/blueprint/40-development-guidelines/analysis-levels.md) — уровневая система анализа (--level 1..5)
+- [performance.md](example/dep/blueprint/40-development-guidelines/performance.md) — производительность (кэш, workers, одно чтение)
 
 ## Связанные разделы
 

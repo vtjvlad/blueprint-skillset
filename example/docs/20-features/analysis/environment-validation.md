@@ -89,8 +89,8 @@ tags: [P]
 
 ## Зависимости
 
-- [file-environment-analysis.md](file-environment-analysis.md) (корень; не prerequisite)
-- [runtime-dependency-analysis.md](runtime-dependency-analysis.md) (дополняет «чем запускать»)
+- [file-environment-analysis.md](example/docs/20-features/analysis/file-environment-analysis.md) (корень; не prerequisite)
+- [runtime-dependency-analysis.md](example/docs/20-features/analysis/runtime-dependency-analysis.md) (дополняет «чем запускать»)
 - [s04-flags.md](../../50-cli/s04-flags.md)
 
 ## Acceptance criteria

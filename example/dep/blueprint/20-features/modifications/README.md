@@ -13,15 +13,15 @@ status: draft
 
 ## Содержание
 
-- [environment-operations.md](environment-operations.md) — установка зависимостей, пакетных менеджеров
-- [code-operations.md](code-operations.md) — форматирование, нормализация
-- [imports-exports-operations.md](imports-exports-operations.md) — корректировка импортов/экспортов
-- [functions-variables-operations.md](functions-variables-operations.md) — функции и переменные
-- [comments-operations.md](comments-operations.md) — работа с комментариями
-- [other-operations.md](other-operations.md) — расширяемость операций
-- [composition.md](composition.md) — комбинирование, переиспользование анализа
-- [safety.md](safety.md) — preview, backup, undo, отчёты
-- [ai-integration.md](ai-integration.md) — использование ИИ
+- [environment-operations.md](example/dep/blueprint/20-features/modifications/environment-operations.md) — установка зависимостей, пакетных менеджеров
+- [code-operations.md](example/dep/blueprint/20-features/modifications/code-operations.md) — форматирование, нормализация
+- [imports-exports-operations.md](example/dep/blueprint/20-features/modifications/imports-exports-operations.md) — корректировка импортов/экспортов
+- [functions-variables-operations.md](example/dep/blueprint/20-features/modifications/functions-variables-operations.md) — функции и переменные
+- [comments-operations.md](example/dep/blueprint/20-features/modifications/comments-operations.md) — работа с комментариями
+- [other-operations.md](example/dep/blueprint/20-features/modifications/other-operations.md) — расширяемость операций
+- [composition.md](example/dep/blueprint/20-features/modifications/composition.md) — комбинирование, переиспользование анализа
+- [safety.md](example/dep/blueprint/20-features/modifications/safety.md) — preview, backup, undo, отчёты
+- [ai-integration.md](example/dep/blueprint/20-features/modifications/ai-integration.md) — использование ИИ
 
 ## Связанные разделы
 

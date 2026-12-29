@@ -13,7 +13,7 @@ status: draft
 
 ## Спецификация
 
-Полный текст требований: [project-context-spec.md](project-context-spec.md)
+Полный текст требований: [project-context-spec.md](example/dep/blueprint/90-context/project-context-spec.md)
 
 ## Шаблон секций (заполняется по мере разработки)
 

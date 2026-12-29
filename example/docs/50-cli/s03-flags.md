@@ -15,7 +15,7 @@ source: handbook/roadmap/stages/03-validation.md, docs/50-cli/interface.md
 
 ## Правила short (наследство S01)
 
-См. [interface.md — Короткие флаги](interface.md#короткие-флаги).
+См. [interface.md — Короткие флаги](example/docs/50-cli/interface.md#короткие-флаги).
 
 Кратко: одна буква → при коллизии **вторая** буква; short S01/S02 не трогать.
 
@@ -113,7 +113,7 @@ source: handbook/roadmap/stages/03-validation.md, docs/50-cli/interface.md
 
 Точный layout — reporters; смысл: severity + code + краткий контекст.
 
-См. также [output-formats.md](output-formats.md#секции-s03).
+См. также [output-formats.md](example/docs/50-cli/output-formats.md#секции-s03).
 
 ## Acceptance criteria
 

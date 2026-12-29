@@ -14,7 +14,7 @@ status: draft
 
 ## Связанные разделы
 
-- [unified-project-model.md](unified-project-model.md)
-- [dependency.md](dependency.md)
-- [import.md](import.md)
-- [export.md](export.md)
+- [unified-project-model.md](example/dep/blueprint/99-terminology/unified-project-model.md)
+- [dependency.md](example/dep/blueprint/99-terminology/dependency.md)
+- [import.md](example/dep/blueprint/99-terminology/import.md)
+- [export.md](example/dep/blueprint/99-terminology/export.md)

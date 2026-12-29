@@ -13,6 +13,6 @@ status: draft
 
 ## Связанные разделы
 
-- [export.md](export.md)
-- [module.md](module.md)
-- [dependency-graph.md](dependency-graph.md)
+- [export.md](example/dep/blueprint/99-terminology/export.md)
+- [module.md](example/dep/blueprint/99-terminology/module.md)
+- [dependency-graph.md](example/dep/blueprint/99-terminology/dependency-graph.md)

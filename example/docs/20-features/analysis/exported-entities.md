@@ -120,7 +120,7 @@ Short-алгоритм: [interface.md](../../50-cli/interface.md#коротки�
 ## Зависимости
 
 - S01: `parsers`, контракт инспектора, pipeline
-- [import-export-analysis.md](import-export-analysis.md) (смежный уровень)
+- [import-export-analysis.md](example/docs/20-features/analysis/import-export-analysis.md) (смежный уровень)
 - [s02-flags.md](../../50-cli/s02-flags.md)
 
 ## Acceptance criteria

@@ -26,7 +26,7 @@ tags: [P]
 - Подбор флагов/примеров команд с путём файла (можно кратко в `example` позже; в S04 — имя + availability)
 - `sudo`-варианты и privilege escalation
 - Windows-specific (`type`, `findstr`) как обязательные — optional best-effort если `process.platform === 'win32'`
-- Запуск файла через runtime (это [runtime-dependency-analysis](runtime-dependency-analysis.md))
+- Запуск файла через runtime (это [runtime-dependency-analysis](example/docs/20-features/analysis/runtime-dependency-analysis.md))
 
 ## CLI
 

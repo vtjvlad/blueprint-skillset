@@ -13,6 +13,6 @@ status: draft
 
 ## Связанные разделы
 
-- [import.md](import.md)
-- [module.md](module.md)
-- [symbol-index.md](symbol-index.md)
+- [import.md](example/dep/blueprint/99-terminology/import.md)
+- [module.md](example/dep/blueprint/99-terminology/module.md)
+- [symbol-index.md](example/dep/blueprint/99-terminology/symbol-index.md)

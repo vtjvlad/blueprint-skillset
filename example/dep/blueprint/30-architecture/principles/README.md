@@ -11,11 +11,11 @@ status: draft
 
 ## Содержание
 
-- [modularity-and-responsibility.md](modularity-and-responsibility.md) — модульность и ответственность
-- [contract-based-design.md](contract-based-design.md) — контрактность
-- [implementation-isolation.md](implementation-isolation.md) — изоляция реализации
-- [loose-coupling.md](loose-coupling.md) — слабая связанность
-- [scalability.md](scalability.md) — масштабируемость
-- [extensibility.md](extensibility.md) — расширяемость
-- [operation-composition.md](operation-composition.md) — композиция операций
-- [reuse.md](reuse.md) — повторное использование
+- [modularity-and-responsibility.md](example/dep/blueprint/30-architecture/principles/modularity-and-responsibility.md) — модульность и ответственность
+- [contract-based-design.md](example/dep/blueprint/30-architecture/principles/contract-based-design.md) — контрактность
+- [implementation-isolation.md](example/dep/blueprint/30-architecture/principles/implementation-isolation.md) — изоляция реализации
+- [loose-coupling.md](example/dep/blueprint/30-architecture/principles/loose-coupling.md) — слабая связанность
+- [scalability.md](example/dep/blueprint/30-architecture/principles/scalability.md) — масштабируемость
+- [extensibility.md](example/dep/blueprint/30-architecture/principles/extensibility.md) — расширяемость
+- [operation-composition.md](example/dep/blueprint/30-architecture/principles/operation-composition.md) — композиция операций
+- [reuse.md](example/dep/blueprint/30-architecture/principles/reuse.md) — повторное использование

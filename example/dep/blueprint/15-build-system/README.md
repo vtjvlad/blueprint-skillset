@@ -11,18 +11,18 @@ status: draft
 
 ## Содержание раздела
 
-- [README.md](README.md) — назначение (из prompt.md)
-- [monorepo-structure.md](monorepo-structure.md) — структура каталогов монорепозитория
-- [build-stages.md](build-stages.md) — этапы сборки (Clean → Publish)
-- [build-graph.md](build-graph.md) — граф зависимостей пакетов
-- [incremental-build.md](incremental-build.md) — инкрементальная сборка
-- [artifacts.md](artifacts.md) — артефакты сборки
-- [module-build.md](module-build.md) — независимая сборка модулей
-- [task-system.md](task-system.md) — декларативный граф задач
-- [build-profiles.md](build-profiles.md) — профили сборки
-- [monorepo.md](monorepo.md) — управление монорепозиторием
-- [release-system.md](release-system.md) — система релизов
-- [development-workflow.md](development-workflow.md) — цикл локальной разработки
+- [README.md](example/dep/blueprint/15-build-system/README.md) — назначение (из prompt.md)
+- [monorepo-structure.md](example/dep/blueprint/15-build-system/monorepo-structure.md) — структура каталогов монорепозитория
+- [build-stages.md](example/dep/blueprint/15-build-system/build-stages.md) — этапы сборки (Clean → Publish)
+- [build-graph.md](example/dep/blueprint/15-build-system/build-graph.md) — граф зависимостей пакетов
+- [incremental-build.md](example/dep/blueprint/15-build-system/incremental-build.md) — инкрементальная сборка
+- [artifacts.md](example/dep/blueprint/15-build-system/artifacts.md) — артефакты сборки
+- [module-build.md](example/dep/blueprint/15-build-system/module-build.md) — независимая сборка модулей
+- [task-system.md](example/dep/blueprint/15-build-system/task-system.md) — декларативный граф задач
+- [build-profiles.md](example/dep/blueprint/15-build-system/build-profiles.md) — профили сборки
+- [monorepo.md](example/dep/blueprint/15-build-system/monorepo.md) — управление монорепозиторием
+- [release-system.md](example/dep/blueprint/15-build-system/release-system.md) — система релизов
+- [development-workflow.md](example/dep/blueprint/15-build-system/development-workflow.md) — цикл локальной разработки
 
 ## Назначение
 

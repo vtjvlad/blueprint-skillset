@@ -17,7 +17,7 @@ source: .dep/.blueprint/15-build-system/monorepo-structure.md, monorepo.md
 
 **Входит:** решение о monorepo по реальной нужде; layout `apps/` + `packages/` (+ inspectors); выделение пакетов без пустых «на будущее».
 
-**Не входит:** полная build-система / CI / release pipeline — это **[S11](11-build-system.md)** после закрытия S10.
+**Не входит:** полная build-система / CI / release pipeline — это **[S11](example/handbook/roadmap/stages/11-build-system.md)** после закрытия S10.
 
 ## Зависимости
 

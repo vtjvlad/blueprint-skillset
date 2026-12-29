@@ -8,7 +8,7 @@ source: handbook/roadmap/stages
 # Сводный TODO-чеклист
 
 Единая картина прогресса по этапам `S01`–`S11`.  
-Детали, `dependsOn` и exit criteria — в [stages/](stages/) и [mvp-backlog.md](mvp-backlog.md).  
+Детали, `dependsOn` и exit criteria — в [stages/](stages/) и [mvp-backlog.md](example/handbook/roadmap/mvp-backlog.md).  
 При закрытии пункта синхронизируй статус в файле этапа / backlog.
 
 **Активный этап:** S08. S01–S07 — `завершено`.
@@ -17,7 +17,7 @@ source: handbook/roadmap/stages
 
 ## S01 — MVP core
 
-Детали: [stages/01-mvp-core.md](stages/01-mvp-core.md), [mvp-backlog.md](mvp-backlog.md)
+Детали: [stages/01-mvp-core.md](example/handbook/roadmap/stages/01-mvp-core.md), [mvp-backlog.md](example/handbook/roadmap/mvp-backlog.md)
 
 ### S01-A — Спека
 - [x] MVP-001: утвердить рабочую спеку `docs/` + `handbook/`
@@ -43,7 +43,7 @@ source: handbook/roadmap/stages
 
 ## S02 — Углубление анализа B/M
 
-Детали: [stages/02-deepen-analysis.md](stages/02-deepen-analysis.md)
+Детали: [stages/02-deepen-analysis.md](example/handbook/roadmap/stages/02-deepen-analysis.md)
 
 ### S02-A — Спека
 - [x] S02-001: спека additional-file-information в docs
@@ -66,7 +66,7 @@ source: handbook/roadmap/stages
 
 ## S03 — Validation (D)
 
-Детали: [stages/03-validation.md](stages/03-validation.md)
+Детали: [stages/03-validation.md](example/handbook/roadmap/stages/03-validation.md)
 
 ### S03-A — Спека
 - [x] S03-001: спека validation в docs (`validation.md` + `s03-flags.md`)
@@ -88,7 +88,7 @@ source: handbook/roadmap/stages
 
 ## S04 — Environment / runtime (P+U)
 
-Детали: [stages/04-environment-runtime.md](stages/04-environment-runtime.md)
+Детали: [stages/04-environment-runtime.md](example/handbook/roadmap/stages/04-environment-runtime.md)
 
 ### S04-A — Спека
 - [x] S04-001: спека P-кластера в docs (environment, commands, env-validation + s04-flags)
@@ -113,7 +113,7 @@ source: handbook/roadmap/stages
 
 ## S05 — Visualization + config (E)
 
-Детали: [stages/05-visualization-config.md](stages/05-visualization-config.md)
+Детали: [stages/05-visualization-config.md](example/handbook/roadmap/stages/05-visualization-config.md)
 
 ### S05-A — Спека
 - [x] S05-001: спека visualization ([visualization.md](../../docs/20-features/analysis/visualization.md), [s05-flags.md](../../docs/50-cli/s05-flags.md))
@@ -136,7 +136,7 @@ source: handbook/roadmap/stages
 
 ## S06 — Quality + AI explain (F+I)
 
-Детали: [stages/06-quality-ai.md](stages/06-quality-ai.md)
+Детали: [stages/06-quality-ai.md](example/handbook/roadmap/stages/06-quality-ai.md)
 
 ### S06-A — Спека
 - [x] S06-001: спека code-quality ([code-quality-analysis.md](../../docs/20-features/analysis/code-quality-analysis.md)) — accepted
@@ -158,7 +158,7 @@ source: handbook/roadmap/stages
 
 ## S07 — Modifications / enhancement
 
-Детали: [stages/07-modifications.md](stages/07-modifications.md)
+Детали: [stages/07-modifications.md](example/handbook/roadmap/stages/07-modifications.md)
 
 ### S07-A — Спека
 - [x] S07-001: спека safety (preview/backup/undo/dry-run)
@@ -183,7 +183,7 @@ source: handbook/roadmap/stages
 
 ## S08 — TUI и поверхности
 
-Детали: [stages/08-tui-surfaces.md](stages/08-tui-surfaces.md)
+Детали: [stages/08-tui-surfaces.md](example/handbook/roadmap/stages/08-tui-surfaces.md)
 
 ### S08-A — Спека
 - [ ] S08-001: спека TUI в docs
@@ -205,7 +205,7 @@ source: handbook/roadmap/stages
 
 ## S09 — Multi-language + LSP/Tree-sitter
 
-Детали: [stages/09-multilang.md](stages/09-multilang.md)
+Детали: [stages/09-multilang.md](example/handbook/roadmap/stages/09-multilang.md)
 
 ### S09-A — Спека
 - [ ] S09-001: ADR — первый язык beyond JS
@@ -227,7 +227,7 @@ source: handbook/roadmap/stages
 
 ## S10 — Platform / monorepo
 
-Детали: [stages/10-platform-monorepo.md](stages/10-platform-monorepo.md)
+Детали: [stages/10-platform-monorepo.md](example/handbook/roadmap/stages/10-platform-monorepo.md)
 
 ### S10-A — Спека / решение
 - [ ] S10-001: approve — monorepo действительно нужен
@@ -245,7 +245,7 @@ source: handbook/roadmap/stages
 
 ## S11 — Build System
 
-Детали: [stages/11-build-system.md](stages/11-build-system.md)
+Детали: [stages/11-build-system.md](example/handbook/roadmap/stages/11-build-system.md)
 
 ### S11-A — Спека
 - [ ] S11-001: спека build stages (Clean → Release Bundle)

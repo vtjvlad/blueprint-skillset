@@ -15,9 +15,9 @@ source: .dep/.blueprint/70-adr, 80-roadmap, 90-context
 
 | Раздел | Назначение |
 |--------|------------|
-| [`adr/`](adr/README.md) | Журнал архитектурных решений |
-| [`roadmap/`](roadmap/README.md) | Полный roadmap S01–S11, backlog, TODO-чеклист |
-| [`context/`](context/README.md) | Постоянный контекст проекта |
+| [`adr/`](example/handbook/adr/README.md) | Журнал архитектурных решений |
+| [`roadmap/`](example/handbook/roadmap/README.md) | Полный roadmap S01–S11, backlog, TODO-чеклист |
+| [`context/`](example/handbook/context/README.md) | Постоянный контекст проекта |
 
 ## Правила обновления
 

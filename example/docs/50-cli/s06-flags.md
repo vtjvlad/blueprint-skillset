@@ -15,7 +15,7 @@ source: handbook/roadmap/stages/06-quality-ai.md, docs/50-cli/interface.md
 
 ## Правила short
 
-См. [interface.md — Короткие флаги](interface.md#короткие-флаги).  
+См. [interface.md — Короткие флаги](example/docs/50-cli/interface.md#короткие-флаги).  
 Short S01–S05 не переназначать  
 (`-b|-i|-e|-g|-j|-p|-h|-v|-a|-en|-va|-env|-c|-ec|-r|-io|-m|-gr|-vj|-me|-l|-pr|-cf`).
 
@@ -89,7 +89,7 @@ Short S01–S05 не переназначать
 
 ## Text (идея секций)
 
-См. [output-formats.md](output-formats.md#секции-s06).
+См. [output-formats.md](example/docs/50-cli/output-formats.md#секции-s06).
 
 ```
 ┌─ quality ──────────────────────────────────────┐

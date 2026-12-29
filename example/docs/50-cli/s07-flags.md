@@ -13,7 +13,7 @@ source: handbook/roadmap/stages/07-modifications.md, docs/50-cli/interface.md
 
 ## Правила short
 
-См. [interface.md — Короткие флаги](interface.md#короткие-флаги).  
+См. [interface.md — Короткие флаги](example/docs/50-cli/interface.md#короткие-флаги).  
 Short S01–S06 не переназначать  
 (`-b|-i|-e|-g|-j|-p|-h|-v|-a|-en|-va|-env|-c|-ec|-r|-io|-m|-gr|-vj|-me|-l|-pr|-cf|-q|-ex`).
 

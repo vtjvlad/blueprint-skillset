@@ -106,7 +106,7 @@ tags: [P]
 
 ## Зависимости
 
-- [scan / root](dependency-analysis.md) (правила корня)
+- [scan / root](example/docs/20-features/analysis/dependency-analysis.md) (правила корня)
 - [s04-flags.md](../../50-cli/s04-flags.md)
 - [inspector-contract.md](../../20-architecture/inspector-contract.md)
 

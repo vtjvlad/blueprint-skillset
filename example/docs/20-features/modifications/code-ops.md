@@ -37,7 +37,7 @@ tags: [E, F]
 | `--sort-imports` | `-si` | `-s` свободна, но mnemonic sort-imports → `-si` (двухбуквенный ок; `-s` можно оставить свободным) |
 
 Не в default-all / levels.  
-Без `--apply` → preview only ([safety.md](safety.md)).
+Без `--apply` → preview only ([safety.md](example/docs/20-features/modifications/safety.md)).
 
 ## Вход
 
@@ -55,7 +55,7 @@ tags: [E, F]
 
 1. Детерминизм: одинаковый вход → одинаковый `after`.
 2. Не трогать содержимое строк / шаблонных литералов / комментариев (кроме trailing ws на пустых строках комментариев — по политике format: **не** менять текст комментария).
-3. `sort-imports` не удаляет и не добавляет импорты (это [imports-exports-ops.md](imports-exports-ops.md)).
+3. `sort-imports` не удаляет и не добавляет импорты (это [imports-exports-ops.md](example/docs/20-features/modifications/imports-exports-ops.md)).
 4. Комбинация `-f -si`: сначала format-нормализация ws, затем sort (или наоборот — **зафиксировать в реализации**: **sort → format** чтобы format не разъезжал группы). Рекомендация S07: **sort-imports → format**.
 5. Парсинг невалидного JS → Change не строится; ошибка op `PARSE_FAILED` (не silent empty).
 
@@ -68,7 +68,7 @@ tags: [E, F]
 
 ## Зависимости
 
-- [safety.md](safety.md)
+- [safety.md](example/docs/20-features/modifications/safety.md)
 - [s07-flags.md](../../50-cli/s07-flags.md)
 - Опционально quality metrics (не обязательны)
 

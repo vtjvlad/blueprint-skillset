@@ -11,11 +11,11 @@ status: draft
 
 ## Содержание раздела
 
-- [architecture-decision-records.md](architecture-decision-records.md) — назначение ADR
-- [record-creation-rules.md](record-creation-rules.md) — когда создавать / не создавать запись
-- [record-structure.md](record-structure.md) — структура записи (ADR-0001, ...)
-- [automatic-creation.md](automatic-creation.md) — правила для Cursor
-- [core-principle.md](core-principle.md) — «почему», а не «что»
+- [architecture-decision-records.md](example/dep/blueprint/70-adr/architecture-decision-records.md) — назначение ADR
+- [record-creation-rules.md](example/dep/blueprint/70-adr/record-creation-rules.md) — когда создавать / не создавать запись
+- [record-structure.md](example/dep/blueprint/70-adr/record-structure.md) — структура записи (ADR-0001, ...)
+- [automatic-creation.md](example/dep/blueprint/70-adr/automatic-creation.md) — правила для Cursor
+- [core-principle.md](example/dep/blueprint/70-adr/core-principle.md) — «почему», а не «что»
 
 ## Связанные разделы
 

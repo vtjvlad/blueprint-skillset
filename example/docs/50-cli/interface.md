@@ -61,9 +61,9 @@ dependra|fds|deps|dep <file> [options]
 
 У MVP-флагов S01 буквы не пересекаются → все однобуквенные lowercase.
 
-**Не в MVP / не в S01:** `--level` (см. [analysis-levels.md](../40-development/analysis-levels.md); реализация сахара — S05 / [s05-flags.md](s05-flags.md)).
+**Не в MVP / не в S01:** `--level` (см. [analysis-levels.md](../40-development/analysis-levels.md); реализация сахара — S05 / [s05-flags.md](example/docs/50-cli/s05-flags.md)).
 
-Расширения следующих этапов: [s02-flags.md](s02-flags.md), [s03-flags.md](s03-flags.md), [s04-flags.md](s04-flags.md), [s05-flags.md](s05-flags.md), [s06-flags.md](s06-flags.md), [s07-flags.md](s07-flags.md).
+Расширения следующих этапов: [s02-flags.md](example/docs/50-cli/s02-flags.md), [s03-flags.md](example/docs/50-cli/s03-flags.md), [s04-flags.md](example/docs/50-cli/s04-flags.md), [s05-flags.md](example/docs/50-cli/s05-flags.md), [s06-flags.md](example/docs/50-cli/s06-flags.md), [s07-flags.md](example/docs/50-cli/s07-flags.md).
 
 Если не указан ни один из `--basic|-b|--imports|-i|--exports|-e|--graph|-g`, по умолчанию: **все четыре операции S01**.  
 Операции S02+ в default-all **не** входят (только явный флаг).
@@ -111,7 +111,7 @@ dependra|fds|deps|dep <file> [options]
 
 ## Выход
 
-См. [output-formats.md](output-formats.md).
+См. [output-formats.md](example/docs/50-cli/output-formats.md).
 
 ## Коды выхода
 
@@ -146,6 +146,6 @@ dependra|fds|deps|dep <file> [options]
 - [ ] Короткие флаги `-b|-i|-e|-g|-j|-p` эквивалентны long-формам
 - [ ] Алгоритм short: при коллизии — вторая буква; S01 short стабильны (см. S02 `-en`)
 - [ ] Коды выхода соответствуют таблице
-- [ ] Нет флага `--level` в MVP (S05: [s05-flags.md](s05-flags.md))
+- [ ] Нет флага `--level` в MVP (S05: [s05-flags.md](example/docs/50-cli/s05-flags.md))
 - [ ] npm `bin` содержит `dependra`, `fds`, `deps`, `dep`
 - [ ] Расширения S02+ описаны в s02–s05-flags.md

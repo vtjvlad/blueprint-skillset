@@ -14,6 +14,6 @@ status: draft
 
 ## Связанные разделы
 
-- [unified-project-model.md](unified-project-model.md)
-- [modification.md](modification.md)
-- [symbol-index.md](symbol-index.md)
+- [unified-project-model.md](example/dep/blueprint/99-terminology/unified-project-model.md)
+- [modification.md](example/dep/blueprint/99-terminology/modification.md)
+- [symbol-index.md](example/dep/blueprint/99-terminology/symbol-index.md)

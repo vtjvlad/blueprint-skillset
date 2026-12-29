@@ -28,7 +28,7 @@ tags: [M]
 - Полноценный индексер с кэшем
 - npm-граф пакетов
 - Runtime-зависимости (`deferred` U)
-- Mermaid/Graphviz/viz-json ([visualization.md](visualization.md), S05)
+- Mermaid/Graphviz/viz-json ([visualization.md](example/docs/20-features/analysis/visualization.md), S05)
 
 ## Вход
 
@@ -91,7 +91,7 @@ src/main.js                    src/lib.js
 
 ## Зависимости
 
-- [import-export-analysis.md](import-export-analysis.md) (prerequisite)
+- [import-export-analysis.md](example/docs/20-features/analysis/import-export-analysis.md) (prerequisite)
 - [interface.md](../../50-cli/interface.md) (pipeline)
 - `dependency` / `graph`, `scanner`
 - [project-model.md](../../20-architecture/project-model.md)

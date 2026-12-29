@@ -13,7 +13,7 @@ source: .dep/.blueprint/90-context
 
 ## Документы
 
-- [project.md](project.md) — заполняемый индекс
+- [project.md](example/handbook/context/project.md) — заполняемый индекс
 
 ## Назначение
 

@@ -89,7 +89,7 @@ tags: [I]
 ## Зависимости
 
 - [ai-explain.md](../analysis/ai-explain.md) (стек провайдеров)
-- [safety.md](safety.md)
+- [safety.md](example/docs/20-features/modifications/safety.md)
 - [s07-flags.md](../../50-cli/s07-flags.md)
 - [s05-config.md](../../35-configuration/s05-config.md)
 

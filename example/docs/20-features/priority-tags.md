@@ -24,7 +24,7 @@ source: .dep/.blueprint/20-features/priority-tags.md
 
 ## Для MVP (0.0.1)
 
-Реализуем фичи с тегами **B** и **M** из [mvp-scope.md](mvp-scope.md). Остальные теги — deferred.
+Реализуем фичи с тегами **B** и **M** из [mvp-scope.md](example/docs/20-features/mvp-scope.md). Остальные теги — deferred.
 
 ## Acceptance criteria
 

@@ -186,8 +186,8 @@ tags: [I]
 
 ## Зависимости
 
-- [code-quality-analysis.md](code-quality-analysis.md)
-- [validation.md](validation.md) (опциональный вход)
+- [code-quality-analysis.md](example/docs/20-features/analysis/code-quality-analysis.md)
+- [validation.md](example/docs/20-features/analysis/validation.md) (опциональный вход)
 - [s05-config.md](../../35-configuration/s05-config.md) (`[ai]`)
 - [s06-flags.md](../../50-cli/s06-flags.md)
 - [inspector-contract.md](../../20-architecture/inspector-contract.md) (форма результата)

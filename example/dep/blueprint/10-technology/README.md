@@ -11,13 +11,13 @@ status: draft
 
 ## Содержание раздела
 
-- [00-used-stack/README.md](00-used-stack/README.md) — обзор стека
-- [10-primary-development-stack/README.md](10-primary-development-stack/README.md) — основной стек (JavaScript, Node.js, ES Modules)
-- [20-external-tools/README.md](20-external-tools/README.md) — внешние инструменты (Tree-sitter, LSP, AST)
-- [30-interpreted-languages/README.md](30-interpreted-languages/README.md) — вспомогательные интерпретируемые языки
-- [40-architecture-optimization/README.md](40-architecture-optimization/README.md) — высокопроизводительные компоненты (Rust, Zig, Go)
-- [50-technology-neutrality/README.md](50-technology-neutrality/README.md) — технологическая нейтральность
-- [60-artificial-intelligence/README.md](60-artificial-intelligence/README.md) — интеграция ИИ
+- [00-used-stack/README.md](example/dep/blueprint/10-technology/00-used-stack/README.md) — обзор стека
+- [10-primary-development-stack/README.md](example/dep/blueprint/10-technology/10-primary-development-stack/README.md) — основной стек (JavaScript, Node.js, ES Modules)
+- [20-external-tools/README.md](example/dep/blueprint/10-technology/20-external-tools/README.md) — внешние инструменты (Tree-sitter, LSP, AST)
+- [30-interpreted-languages/README.md](example/dep/blueprint/10-technology/30-interpreted-languages/README.md) — вспомогательные интерпретируемые языки
+- [40-architecture-optimization/README.md](example/dep/blueprint/10-technology/40-architecture-optimization/README.md) — высокопроизводительные компоненты (Rust, Zig, Go)
+- [50-technology-neutrality/README.md](example/dep/blueprint/10-technology/50-technology-neutrality/README.md) — технологическая нейтральность
+- [60-artificial-intelligence/README.md](example/dep/blueprint/10-technology/60-artificial-intelligence/README.md) — интеграция ИИ
 
 ## Связанные разделы
 

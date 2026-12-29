@@ -28,6 +28,6 @@ status: draft
 
 ## Связанные разделы
 
-- [symbol-index.md](symbol-index.md)
-- [semantic-model.md](semantic-model.md)
-- [ast.md](ast.md)
+- [symbol-index.md](example/dep/blueprint/99-terminology/symbol-index.md)
+- [semantic-model.md](example/dep/blueprint/99-terminology/semantic-model.md)
+- [ast.md](example/dep/blueprint/99-terminology/ast.md)

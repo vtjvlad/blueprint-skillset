@@ -27,5 +27,5 @@ LSP дополняет AST и помогает уточнять Семантич
 
 ## Связанные разделы
 
-- [semantic-model.md](semantic-model.md)
-- [language-backend.md](language-backend.md)
+- [semantic-model.md](example/dep/blueprint/99-terminology/semantic-model.md)
+- [language-backend.md](example/dep/blueprint/99-terminology/language-backend.md)

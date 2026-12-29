@@ -142,8 +142,8 @@ extract(context): { data: object } | { skip: true, reason: string }
 
 ## Зависимости
 
-- [basic-file-information.md](basic-file-information.md) (не дублировать)
-- [additional-file-information.md](additional-file-information.md) (граница)
+- [basic-file-information.md](example/docs/20-features/analysis/basic-file-information.md) (не дублировать)
+- [additional-file-information.md](example/docs/20-features/analysis/additional-file-information.md) (граница)
 - [inspector-contract.md](../../20-architecture/inspector-contract.md)
 - [modules.md](../../20-architecture/modules.md) (`metadata/`)
 - [s05-flags.md](../../50-cli/s05-flags.md)

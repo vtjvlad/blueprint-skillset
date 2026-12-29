@@ -49,7 +49,7 @@ source: .dep/.blueprint/50-user/cli-flags.md, 35-configurations/output-settings.
 }
 ```
 
-Правила наполнения `results` — [interface.md](interface.md) (таблица флагов + pipeline).
+Правила наполнения `results` — [interface.md](example/docs/50-cli/interface.md) (таблица флагов + pipeline).
 
 - В `results` только инспекторы, запрошенные пользователем как операции отчёта.
 - У `import-export-analysis.data` поля `imports` / `exports` присутствуют согласно флагам (см. фильтрацию в interface).
@@ -136,7 +136,7 @@ ANSI-цвет: только если stdout — TTY и не задан `NO_COLOR
 
 ## Секции S02
 
-Флаги и pipeline: [s02-flags.md](s02-flags.md). В text — отдельные рамки; в JSON — ключи инспекторов и поля `options.additional` / `options.entities`.
+Флаги и pipeline: [s02-flags.md](example/docs/50-cli/s02-flags.md). В text — отдельные рамки; в JSON — ключи инспекторов и поля `options.additional` / `options.entities`.
 
 ```
 ┌─ additional ───────────────────────────────────┐
@@ -154,7 +154,7 @@ ANSI-цвет: только если stdout — TTY и не задан `NO_COLOR
 
 ## Секции S03
 
-Флаги и pipeline: [s03-flags.md](s03-flags.md). В text — рамка `diagnostics`; в JSON — ключ `validation` и поле `options.validate`.
+Флаги и pipeline: [s03-flags.md](example/docs/50-cli/s03-flags.md). В text — рамка `diagnostics`; в JSON — ключ `validation` и поле `options.validate`.
 
 ```
 ┌─ diagnostics ──────────────────────────────────┐
@@ -167,7 +167,7 @@ ANSI-цвет: только если stdout — TTY и не задан `NO_COLOR
 
 ## Секции S04
 
-Флаги и pipeline: [s04-flags.md](s04-flags.md).
+Флаги и pipeline: [s04-flags.md](example/docs/50-cli/s04-flags.md).
 
 | options.* | results key | text title |
 |-----------|-------------|------------|
@@ -182,7 +182,7 @@ ANSI-цвет: только если stdout — TTY и не задан `NO_COLOR
 
 ## Секции S05
 
-Флаги и pipeline: [s05-flags.md](s05-flags.md). Config: [s05-config.md](../35-configuration/s05-config.md).
+Флаги и pipeline: [s05-flags.md](example/docs/50-cli/s05-flags.md). Config: [s05-config.md](../35-configuration/s05-config.md).
 
 | options.* | results key | text title |
 |-----------|-------------|------------|
@@ -208,7 +208,7 @@ ANSI-цвет: только если stdout — TTY и не задан `NO_COLOR
 
 ## Секции S06
 
-Флаги и pipeline: [s06-flags.md](s06-flags.md).
+Флаги и pipeline: [s06-flags.md](example/docs/50-cli/s06-flags.md).
 
 | options.* | results key | text title |
 |-----------|-------------|------------|
@@ -232,7 +232,7 @@ ANSI-цвет: только если stdout — TTY и не задан `NO_COLOR
 
 ## Секции S07
 
-Флаги и pipeline: [s07-flags.md](s07-flags.md).  
+Флаги и pipeline: [s07-flags.md](example/docs/50-cli/s07-flags.md).  
 Подсистема: [modifications/](../20-features/modifications/README.md).
 
 | options.* (mutate/safety) | results key | text title |
@@ -258,7 +258,7 @@ ANSI-цвет: только если stdout — TTY и не задан `NO_COLOR
 3. Имена полей зависимостей в graph: `isExternal` (не `external`) — единообразно с моделью.
 4. Форматы Mermaid/Graphviz/viz-json — спека S05: [visualization.md](../20-features/analysis/visualization.md).
 5. Quality / AI explain — спека S06: [code-quality-analysis.md](../20-features/analysis/code-quality-analysis.md), [ai-explain.md](../20-features/analysis/ai-explain.md).
-6. Modifications — спека S07: [modifications/safety.md](../20-features/modifications/safety.md), [s07-flags.md](s07-flags.md).
+6. Modifications — спека S07: [modifications/safety.md](../20-features/modifications/safety.md), [s07-flags.md](example/docs/50-cli/s07-flags.md).
 
 ## Acceptance criteria
 

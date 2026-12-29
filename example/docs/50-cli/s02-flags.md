@@ -15,7 +15,7 @@ source: handbook/roadmap/stages/02-deepen-analysis.md, docs/50-cli/interface.md
 
 ## Правила short (наследство S01)
 
-См. [interface.md — Короткие флаги](interface.md#короткие-флаги).
+См. [interface.md — Короткие флаги](example/docs/50-cli/interface.md#короткие-флаги).
 
 Кратко: одна буква → при коллизии **вторая** буква; short S01 не трогать.
 
@@ -118,7 +118,7 @@ source: handbook/roadmap/stages/02-deepen-analysis.md, docs/50-cli/interface.md
 └────────────────────────────────────────────────┘
 ```
 
-См. также [output-formats.md](output-formats.md#секции-s02).
+См. также [output-formats.md](example/docs/50-cli/output-formats.md#секции-s02).
 
 ## Acceptance criteria
 

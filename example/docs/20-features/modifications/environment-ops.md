@@ -86,7 +86,7 @@ Selective apply: при широком `--apply` dangerous exec **требует
 
 - [environment-validation.md](../analysis/environment-validation.md) (сигналы missing — optional)
 - [runtime-dependency-analysis.md](../analysis/runtime-dependency-analysis.md)
-- [safety.md](safety.md)
+- [safety.md](example/docs/20-features/modifications/safety.md)
 - [s07-flags.md](../../50-cli/s07-flags.md)
 
 ## Acceptance criteria
